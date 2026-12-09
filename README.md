@@ -1,4 +1,12 @@
-# عُنْوَنِي - خريطة العناوين التفاعلية
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/banner-light.svg">
+  <img alt="SmartMap (عُنْوَنِي) — interactive house-addressing map for Muscat" src=".github/assets/banner-dark.svg" width="100%">
+</picture>
+
+<p align="center">
+  <a href="https://github.com/alanqoudif">Faisal Al Anqoudi</a>
+</p>
 
 مشروع MVP لتطوير خريطة افتراضية تفاعلية لعنونة البيوت في سلطنة عُمان.
 
