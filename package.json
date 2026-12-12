@@ -1,5 +1,6 @@
 {
   "name": "omana-address-map",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "bun --hot vite",
